@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>SmartZone - Chi tiết iPhone 14 Plus</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#D946EF", // Fuchsia-500
+            secondary: "#8B5CF6", // Violet-500
+            "background-light": "#F3E8FF",
+            "background-dark": "#1F1D2B",
+            "card-light": "#FFFFFF",
+            "card-dark": "#2D2B3B",
+            "text-light": "#374151",
+            "text-dark": "#E5E7EB",
+            "footer-light": "#E9D5FF",
+            "footer-dark": "#252233",
+          },
+          fontFamily: {
+            sans: ["Inter", "sans-serif"],
+            display: ["Inter", "sans-serif"],
+          },
+          borderRadius: {
+            DEFAULT: "0.5rem",
+            xl: "1rem",
+            "2xl": "1.5rem",
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    .footer-gradient-light {
+      background: linear-gradient(90deg, #f0e1fa 0%, #d8dcfc 100%);
+    }
+
+    .footer-gradient-dark {
+      background: linear-gradient(90deg, #1a1825 0%, #151420 100%);
+    }
+
+    .scrollbar-hide::-webkit-scrollbar {
+      display: none;
+    }
+
+    .scrollbar-hide {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    details>summary {
+      list-style: none;
+    }
+
+    details>summary::-webkit-details-marker {
+      display: none;
+    }
+  </style>
+</head>
+
+<body
+  class="bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark font-sans transition-colors duration-300">
+  <header class="sticky top-0 z-50 bg-card-light dark:bg-card-dark shadow-md">
+    <div class="container mx-auto px-4 py-3">
+      <div class="flex items-center justify-between gap-6">
+        <a class="flex items-center gap-2 group" href="#">
+          <div class="bg-primary/10 p-2 rounded-full">
+            <span class="material-symbols-outlined text-primary text-3xl">smartphone</span>
+          </div>
+          <span
+            class="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary">SmartZone</span>
+        </a>
+        <div class="flex-1 max-w-2xl hidden md:block">
+          <div class="relative">
+            <input
+              class="w-full pl-4 pr-12 py-2.5 rounded-full border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-gray-800 text-sm focus:ring-2 focus:ring-primary focus:border-transparent transition-all"
+              placeholder="Tìm kiếm sản phẩm, thương hiệu..." type="text" />
+            <button
+              class="absolute right-1.5 top-1.5 p-1.5 bg-primary text-white rounded-full hover:bg-opacity-90 transition-colors">
+              <span class="material-symbols-outlined text-sm">search</span>
+            </button>
+          </div>
+        </div>
+        <div class="flex items-center gap-4">
+          <button class="relative p-2 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-full transition-colors group">
+            <span class="material-symbols-outlined group-hover:text-primary">shopping_cart</span>
+            <span
+              class="absolute top-0 right-0 bg-red-500 text-white text-[10px] w-4 h-4 flex items-center justify-center rounded-full">0</span>
+          </button>
+          <a href="login.html"
+            class="hidden sm:flex items-center gap-2 px-4 py-2 bg-primary text-white rounded-full hover:bg-opacity-90 transition-all shadow-lg shadow-primary/30">
+            <span class="material-symbols-outlined text-sm">person</span>
+            <span class="text-sm font-medium">Đăng nhập</span>
+          </a>
+          <button class="p-2 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-full transition-colors"
+            onclick="document.documentElement.classList.toggle('dark')">
+            <span class="material-symbols-outlined dark:hidden">dark_mode</span>
+            <span class="material-symbols-outlined hidden dark:block">light_mode</span>
+          </button>
+        </div>
+      </div>
+      <nav
+        class="mt-4 border-t border-gray-100 dark:border-gray-800 pt-2 hidden md:flex items-center justify-center gap-8">
+        <a class="text-sm font-medium hover:text-primary transition-colors" href="home.html">Trang chủ</a>
+        <a class="text-sm font-semibold text-primary border-b-2 border-primary pb-1" href="product.html">Sản phẩm</a>
+        <a class="text-sm font-medium hover:text-primary transition-colors" href="about.html">Về chúng tôi</a>
+        <a class="text-sm font-medium hover:text-primary transition-colors" href="cart.html">Liên hệ</a>
+        <a class="text-sm font-medium hover:text-primary transition-colors text-red-500 flex items-center gap-1"
+          href="sale.html">
+          <span class="material-symbols-outlined text-base">local_fire_department</span>
+          Khuyến mãi
+        </a>
+      </nav>
+    </div>
+  </header>
+  <main class="container mx-auto px-4 py-6">
+    <div class="flex items-center gap-2 text-sm text-gray-500 mb-6">
+      <a class="hover:text-primary" href="#">Trang chủ</a>
+      <span class="material-symbols-outlined text-xs">chevron_right</span>
+      <a class="hover:text-primary" href="#">Điện thoại</a>
+      <span class="material-symbols-outlined text-xs">chevron_right</span>
+      <span class="text-primary font-medium">iPhone 14 Plus</span>
+    </div>
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-12">
+      <div
+        class="lg:col-span-7 bg-card-light dark:bg-card-dark rounded-2xl p-4 shadow-sm border border-gray-100 dark:border-gray-800 h-fit">
+        <div
+          class="relative w-full h-[400px] md:h-[500px] bg-white rounded-xl mb-4 flex items-center justify-center overflow-hidden group">
+          <img alt="iPhone 14 Plus"
+            class="h-full object-contain p-4 group-hover:scale-105 transition-transform duration-500"
+            src="https://cdn2.cellphones.com.vn/x/media/catalog/product/i/p/iphone-14-plus.jpg" />
+          <button
+            class="absolute top-4 right-4 p-2 bg-gray-100/80 rounded-full hover:bg-gray-200 text-gray-600 transition-colors">
+            <span class="material-symbols-outlined">favorite</span>
+          </button>
+        </div>
+        <div class="grid grid-cols-5 gap-2 md:gap-4">
+          <button class="aspect-square bg-white rounded-lg border-2 border-primary p-1 overflow-hidden">
+            <img alt="Thumbnail 1" class="w-full h-full object-contain"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuACJ4_TbNA4nk3MsXHZMrP3w5sXAdS-7gwnbe2qo4TXald3eObIeGtUJgYzOHxjLuEtNyJ8iNt44XR0YvK_Dd2v6e7bUb2rpUQGQcxHS3GjN5B24tb6HoHOH5WuzdeDlGxO8JqqJqo18lS2GcB2vBrG4j8041-NFDX9Kpdu3Scuer_AmXAXYnYE-3rIxbXnlUV1lhZDDtgsqygjVgl7ruHPGjVdaccbeH1QgiM7ek_UxEMpbrMrVmGUkD55EjOWajeQYCxuz92xKKs" />
+          </button>
+          <button
+            class="aspect-square bg-white rounded-lg border border-gray-200 dark:border-gray-700 hover:border-primary p-1 overflow-hidden transition-colors">
+            <img alt="Thumbnail 2" class="w-full h-full object-contain opacity-70 hover:opacity-100"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuACJ4_TbNA4nk3MsXHZMrP3w5sXAdS-7gwnbe2qo4TXald3eObIeGtUJgYzOHxjLuEtNyJ8iNt44XR0YvK_Dd2v6e7bUb2rpUQGQcxHS3GjN5B24tb6HoHOH5WuzdeDlGxO8JqqJqo18lS2GcB2vBrG4j8041-NFDX9Kpdu3Scuer_AmXAXYnYE-3rIxbXnlUV1lhZDDtgsqygjVgl7ruHPGjVdaccbeH1QgiM7ek_UxEMpbrMrVmGUkD55EjOWajeQYCxuz92xKKs" />
+          </button>
+          <button
+            class="aspect-square bg-white rounded-lg border border-gray-200 dark:border-gray-700 hover:border-primary p-1 overflow-hidden transition-colors">
+            <img alt="Thumbnail 3" class="w-full h-full object-contain opacity-70 hover:opacity-100"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuACJ4_TbNA4nk3MsXHZMrP3w5sXAdS-7gwnbe2qo4TXald3eObIeGtUJgYzOHxjLuEtNyJ8iNt44XR0YvK_Dd2v6e7bUb2rpUQGQcxHS3GjN5B24tb6HoHOH5WuzdeDlGxO8JqqJqo18lS2GcB2vBrG4j8041-NFDX9Kpdu3Scuer_AmXAXYnYE-3rIxbXnlUV1lhZDDtgsqygjVgl7ruHPGjVdaccbeH1QgiM7ek_UxEMpbrMrVmGUkD55EjOWajeQYCxuz92xKKs" />
+          </button>
+          <button
+            class="aspect-square bg-white rounded-lg border border-gray-200 dark:border-gray-700 hover:border-primary p-1 overflow-hidden transition-colors">
+            <img alt="Thumbnail 4" class="w-full h-full object-contain opacity-70 hover:opacity-100"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuACJ4_TbNA4nk3MsXHZMrP3w5sXAdS-7gwnbe2qo4TXald3eObIeGtUJgYzOHxjLuEtNyJ8iNt44XR0YvK_Dd2v6e7bUb2rpUQGQcxHS3GjN5B24tb6HoHOH5WuzdeDlGxO8JqqJqo18lS2GcB2vBrG4j8041-NFDX9Kpdu3Scuer_AmXAXYnYE-3rIxbXnlUV1lhZDDtgsqygjVgl7ruHPGjVdaccbeH1QgiM7ek_UxEMpbrMrVmGUkD55EjOWajeQYCxuz92xKKs" />
+          </button>
+          <div
+            class="aspect-square bg-gray-100 dark:bg-gray-800 rounded-lg flex items-center justify-center cursor-pointer hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors">
+            <span class="text-sm font-medium text-gray-500">+3 ảnh</span>
+          </div>
+        </div>
+      </div>
+      <div class="lg:col-span-5 space-y-6">
+        <div>
+          <div class="flex items-center gap-2 mb-2">
+            <span class="bg-primary/10 text-primary text-xs font-bold px-2 py-1 rounded">Chính hãng VN/A</span>
+            <div class="flex items-center gap-1 text-xs text-yellow-400">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half-stroke"></i>
+              <span class="text-gray-400 ml-1">(24 đánh giá)</span>
+            </div>
+          </div>
+          <h1 class="text-2xl md:text-3xl font-bold mb-2">
+            iPhone 14 Plus 128GB VN/A
+          </h1>
+          <div class="flex items-center gap-4 mb-4">
+            <span class="text-3xl font-bold text-red-500">21.490.000₫</span>
+            <span class="text-lg text-gray-400 line-through">24.990.000₫</span>
+            <span class="bg-red-100 text-red-600 text-xs font-bold px-2 py-1 rounded">-14%</span>
+          </div>
+        </div>
+        <div class="space-y-4">
+          <div>
+            <h3 class="text-sm font-semibold mb-2">Dung lượng</h3>
+            <div class="flex flex-wrap gap-2">
+              <button
+                class="px-4 py-2 border-2 border-primary bg-primary/5 text-primary rounded-lg font-medium text-sm transition-all shadow-sm">
+                128GB
+              </button>
+              <button
+                class="px-4 py-2 border border-gray-200 dark:border-gray-700 hover:border-primary rounded-lg font-medium text-sm transition-all text-gray-600 dark:text-gray-400">
+                256GB
+              </button>
+              <button
+                class="px-4 py-2 border border-gray-200 dark:border-gray-700 hover:border-primary rounded-lg font-medium text-sm transition-all text-gray-600 dark:text-gray-400">
+                512GB
+              </button>
+            </div>
+          </div>
+          <div>
+            <h3 class="text-sm font-semibold mb-2">Màu sắc</h3>
+            <div class="flex flex-wrap gap-3">
+              <button
+                class="w-10 h-10 rounded-full bg-purple-300 ring-2 ring-primary ring-offset-2 dark:ring-offset-card-dark focus:outline-none"></button>
+              <button
+                class="w-10 h-10 rounded-full bg-blue-400 hover:ring-2 hover:ring-primary hover:ring-offset-2 dark:hover:ring-offset-card-dark transition-all"></button>
+              <button
+                class="w-10 h-10 rounded-full bg-slate-800 hover:ring-2 hover:ring-primary hover:ring-offset-2 dark:hover:ring-offset-card-dark transition-all"></button>
+              <button
+                class="w-10 h-10 rounded-full bg-stone-100 border border-gray-300 hover:ring-2 hover:ring-primary hover:ring-offset-2 dark:hover:ring-offset-card-dark transition-all"></button>
+              <button
+                class="w-10 h-10 rounded-full bg-red-500 hover:ring-2 hover:ring-primary hover:ring-offset-2 dark:hover:ring-offset-card-dark transition-all"></button>
+            </div>
+            <p class="text-xs text-gray-500 mt-1">
+              Màu đang chọn:
+              <span class="font-medium text-gray-700 dark:text-gray-300">Tím (Purple)</span>
+            </p>
+          </div>
+        </div>
+        <div class="bg-background-light dark:bg-background-dark/50 p-4 rounded-xl border border-primary/20">
+          <h3 class="font-bold text-sm mb-3 flex items-center gap-2">
+            <span class="material-symbols-outlined text-primary text-sm">redeem</span>
+            Ưu đãi đặc biệt
+          </h3>
+          <ul class="space-y-2 text-sm text-gray-600 dark:text-gray-300">
+            <li class="flex items-start gap-2">
+              <span class="material-symbols-outlined text-green-500 text-sm mt-0.5">check_circle</span>
+              <span>Giảm thêm 300.000đ khi thanh toán qua VNPay</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="material-symbols-outlined text-green-500 text-sm mt-0.5">check_circle</span>
+              <span>Thu cũ đổi mới trợ giá đến 1.5 triệu đồng</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="material-symbols-outlined text-green-500 text-sm mt-0.5">check_circle</span>
+              <span>Tặng ốp lưng MagSafe cao cấp</span>
+            </li>
+          </ul>
+        </div>
+        <div class="flex gap-3">
+          <button
+            class="flex-1 bg-gradient-to-r from-primary to-secondary text-white py-3 rounded-xl font-bold shadow-lg shadow-primary/30 hover:shadow-xl hover:shadow-primary/40 transition-all active:scale-95 flex flex-col items-center justify-center">
+            <span>MUA NGAY</span>
+            <span class="text-[10px] font-normal opacity-90">Giao hàng tận nơi hoặc nhận tại cửa hàng</span>
+          </button>
+          <a href="cart.html"
+            class="w-14 flex flex-col items-center justify-center bg-card-light dark:bg-card-dark border border-primary text-primary rounded-xl hover:bg-primary/5 transition-colors">
+            <span class="material-symbols-outlined">add_shopping_cart</span>
+            <span class="text-[9px] font-bold">Thêm</span>
+          </a>
+        </div>
+        <div class="grid grid-cols-2 gap-4 text-center">
+          <div class="p-3 bg-gray-50 dark:bg-gray-800/50 rounded-lg">
+            <span class="material-symbols-outlined text-primary mb-1">local_shipping</span>
+            <p class="text-xs font-medium">Miễn phí vận chuyển toàn quốc</p>
+          </div>
+          <div class="p-3 bg-gray-50 dark:bg-gray-800/50 rounded-lg">
+            <span class="material-symbols-outlined text-primary mb-1">verified_user</span>
+            <p class="text-xs font-medium">Bảo hành chính hãng 12 tháng</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-12">
+      <div class="lg:col-span-8">
+        <div
+          class="bg-card-light dark:bg-card-dark rounded-2xl p-6 shadow-sm border border-gray-100 dark:border-gray-800 mb-8">
+          <h2 class="text-xl font-bold mb-4 pb-2 border-b dark:border-gray-700">
+            Đặc điểm nổi bật
+          </h2>
+          <div class="prose dark:prose-invert max-w-none text-sm text-gray-600 dark:text-gray-300 space-y-4">
+            <p>
+              iPhone 14 Plus mang đến trải nghiệm màn hình lớn tuyệt đẹp cùng
+              thời lượng pin ấn tượng nhất từng có trên iPhone. Thiết kế bền
+              bỉ với Ceramic Shield và khả năng kháng nước đỉnh cao.
+            </p>
+            <h4 class="font-bold text-base text-gray-800 dark:text-white">
+              Màn hình lớn 6.7 inch sắc nét
+            </h4>
+            <p>
+              Kích thước màn hình tương đương dòng Pro Max giúp bạn có không
+              gian hiển thị rộng rãi để xem phim, chơi game và làm việc. Công
+              nghệ Super Retina XDR mang lại màu sắc chân thực và độ tương
+              phản tuyệt vời.
+            </p>
+            <img alt="Feature Image" class="w-full rounded-xl my-4"
+              src="https://cdn2.cellphones.com.vn/x/media/catalog/product/i/p/iphone-14-plus.jpg" />
+            <h4 class="font-bold text-base text-gray-800 dark:text-white">
+              Pin "trâu" cả ngày dài
+            </h4>
+            <p>
+              Với viên pin dung lượng lớn và sự tối ưu từ chip A15 Bionic,
+              iPhone 14 Plus cho phép xem video liên tục lên đến 26 giờ, giúp
+              bạn thoải mái sử dụng mà không lo hết pin giữa chừng.
+            </p>
+          </div>
+          <div class="mt-4 text-center">
+            <button
+              class="text-primary font-medium hover:underline text-sm flex items-center justify-center gap-1 mx-auto">
+              Xem thêm chi tiết
+              <span class="material-symbols-outlined text-sm">expand_more</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="lg:col-span-4">
+        <div
+          class="bg-card-light dark:bg-card-dark rounded-2xl p-5 shadow-sm border border-gray-100 dark:border-gray-800 sticky top-24">
+          <h3 class="font-bold text-lg mb-4">Thông số kỹ thuật</h3>
+          <div class="space-y-0 text-sm">
+            <div class="grid grid-cols-3 py-3 border-b border-gray-100 dark:border-gray-800">
+              <span class="text-gray-500">Màn hình</span>
+              <span class="col-span-2 font-medium text-gray-800 dark:text-gray-200">6.7 inch, Super Retina XDR
+                OLED</span>
+            </div>
+            <div class="grid grid-cols-3 py-3 border-b border-gray-100 dark:border-gray-800">
+              <span class="text-gray-500">Camera sau</span>
+              <span class="col-span-2 font-medium text-gray-800 dark:text-gray-200">Chính 12MP + Góc siêu rộng
+                12MP</span>
+            </div>
+            <div class="grid grid-cols-3 py-3 border-b border-gray-100 dark:border-gray-800">
+              <span class="text-gray-500">Camera trước</span>
+              <span class="col-span-2 font-medium text-gray-800 dark:text-gray-200">12MP TrueDepth</span>
+            </div>
+            <div class="grid grid-cols-3 py-3 border-b border-gray-100 dark:border-gray-800">
+              <span class="text-gray-500">Chipset</span>
+              <span class="col-span-2 font-medium text-gray-800 dark:text-gray-200">Apple A15 Bionic (5-core GPU)</span>
+            </div>
+            <div class="grid grid-cols-3 py-3 border-b border-gray-100 dark:border-gray-800">
+              <span class="text-gray-500">RAM</span>
+              <span class="col-span-2 font-medium text-gray-800 dark:text-gray-200">6 GB</span>
+            </div>
+            <div class="grid grid-cols-3 py-3 border-b border-gray-100 dark:border-gray-800">
+              <span class="text-gray-500">Bộ nhớ trong</span>
+              <span class="col-span-2 font-medium text-gray-800 dark:text-gray-200">128 GB</span>
+            </div>
+            <div class="grid grid-cols-3 py-3 border-b border-gray-100 dark:border-gray-800">
+              <span class="text-gray-500">Pin</span>
+              <span class="col-span-2 font-medium text-gray-800 dark:text-gray-200">4325 mAh, Sạc nhanh 20W</span>
+            </div>
+            <div class="grid grid-cols-3 py-3">
+              <span class="text-gray-500">Hệ điều hành</span>
+              <span class="col-span-2 font-medium text-gray-800 dark:text-gray-200">iOS 17</span>
+            </div>
+          </div>
+          <button
+            class="w-full mt-4 py-2 border border-gray-200 dark:border-gray-700 rounded-lg text-sm font-medium hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors">
+            Xem cấu hình chi tiết
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-12">
+      <div class="lg:col-span-12">
+        <div
+          class="bg-card-light dark:bg-card-dark rounded-2xl p-6 shadow-sm border border-gray-100 dark:border-gray-800">
+          <h2 class="text-xl font-bold mb-6 pb-2 border-b dark:border-gray-700">
+            Đánh giá từ khách hàng
+          </h2>
+          <div class="flex items-center gap-8 mb-8 bg-gray-50 dark:bg-gray-800/50 p-6 rounded-xl">
+            <div class="text-center">
+              <div class="text-5xl font-bold text-primary mb-1">4.8</div>
+              <div class="text-yellow-400 text-xs mb-1">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half-stroke"></i>
+              </div>
+              <div class="text-xs text-gray-500">24 đánh giá</div>
+            </div>
+            <div class="flex-1 space-y-2">
+              <div class="flex items-center gap-2 text-xs">
+                <span class="w-3">5</span>
+                <i class="fa-solid fa-star text-yellow-400 text-[10px]"></i>
+                <div class="flex-1 h-2 bg-gray-200 dark:bg-gray-700 rounded-full overflow-hidden">
+                  <div class="w-[85%] h-full bg-primary rounded-full"></div>
+                </div>
+                <span class="w-8 text-right text-gray-500">85%</span>
+              </div>
+              <div class="flex items-center gap-2 text-xs">
+                <span class="w-3">4</span>
+                <i class="fa-solid fa-star text-yellow-400 text-[10px]"></i>
+                <div class="flex-1 h-2 bg-gray-200 dark:bg-gray-700 rounded-full overflow-hidden">
+                  <div class="w-[10%] h-full bg-primary rounded-full"></div>
+                </div>
+                <span class="w-8 text-right text-gray-500">10%</span>
+              </div>
+              <div class="flex items-center gap-2 text-xs">
+                <span class="w-3">3</span>
+                <i class="fa-solid fa-star text-yellow-400 text-[10px]"></i>
+                <div class="flex-1 h-2 bg-gray-200 dark:bg-gray-700 rounded-full overflow-hidden">
+                  <div class="w-[5%] h-full bg-primary rounded-full"></div>
+                </div>
+                <span class="w-8 text-right text-gray-500">5%</span>
+              </div>
+            </div>
+            <button
+              class="bg-primary text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-opacity-90 transition-colors whitespace-nowrap">
+              Viết đánh giá
+            </button>
+          </div>
+          <div class="space-y-6">
+            <div class="border-b border-gray-100 dark:border-gray-800 pb-6 last:border-0 last:pb-0">
+              <div class="flex items-center gap-2 mb-2">
+                <div
+                  class="w-8 h-8 rounded-full bg-gradient-to-br from-blue-400 to-purple-500 flex items-center justify-center text-white font-bold text-xs">
+                  H
+                </div>
+                <div>
+                  <div class="text-sm font-bold">Hoàng Tuấn</div>
+                  <div class="text-yellow-400 text-[10px]">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+                <span class="text-xs text-gray-400 ml-auto">3 ngày trước</span>
+              </div>
+              <p class="text-sm text-gray-600 dark:text-gray-300">
+                Pin của iPhone 14 Plus thực sự rất trâu, mình dùng cả ngày vẫn
+                còn hơn 30%. Màn hình to xem phim rất đã.
+              </p>
+            </div>
+            <div class="border-b border-gray-100 dark:border-gray-800 pb-6 last:border-0 last:pb-0">
+              <div class="flex items-center gap-2 mb-2">
+                <div
+                  class="w-8 h-8 rounded-full bg-gradient-to-br from-pink-400 to-orange-500 flex items-center justify-center text-white font-bold text-xs">
+                  L
+                </div>
+                <div>
+                  <div class="text-sm font-bold">Lê Thị Mai</div>
+                  <div class="text-yellow-400 text-[10px]">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                  </div>
+                </div>
+                <span class="text-xs text-gray-400 ml-auto">2 tuần trước</span>
+              </div>
+              <p class="text-sm text-gray-600 dark:text-gray-300">
+                Màu tím nhạt bên ngoài rất xinh. Máy nhẹ hơn dòng Pro Max nên
+                cầm lâu không bị mỏi tay.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="bg-card-light dark:bg-card-dark rounded-2xl p-6 shadow-sm border border-gray-100 dark:border-gray-800 mt-8">
+          <h2 class="text-xl font-bold mb-6 pb-2 border-b dark:border-gray-700">
+            Câu hỏi thường gặp về sản phẩm
+          </h2>
+          <div class="space-y-4">
+            <details class="group [&amp;_summary::-webkit-details-marker]:hidden">
+              <summary
+                class="flex cursor-pointer items-center justify-between gap-1.5 rounded-lg bg-gray-50 dark:bg-gray-800/50 p-4 text-gray-900 dark:text-white font-medium hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+                <h3 class="text-sm font-semibold">
+                  iPhone 14 Plus có Dynamic Island không?
+                </h3>
+                <span
+                  class="material-symbols-outlined shrink-0 transition duration-300 group-open:-rotate-180 text-gray-500">expand_more</span>
+              </summary>
+              <div class="mt-4 px-4 leading-relaxed text-sm text-gray-600 dark:text-gray-300">
+                <p>
+                  Không, iPhone 14 Plus vẫn sử dụng thiết kế notch (tai thỏ)
+                  truyền thống. Dynamic Island chỉ có trên dòng iPhone 14
+                  Pro/Pro Max và iPhone 15 series.
+                </p>
+              </div>
+            </details>
+            <details class="group [&amp;_summary::-webkit-details-marker]:hidden">
+              <summary
+                class="flex cursor-pointer items-center justify-between gap-1.5 rounded-lg bg-gray-50 dark:bg-gray-800/50 p-4 text-gray-900 dark:text-white font-medium hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+                <h3 class="text-sm font-semibold">
+                  Sản phẩm này dùng chip gì?
+                </h3>
+                <span
+                  class="material-symbols-outlined shrink-0 transition duration-300 group-open:-rotate-180 text-gray-500">expand_more</span>
+              </summary>
+              <div class="mt-4 px-4 leading-relaxed text-sm text-gray-600 dark:text-gray-300">
+                <p>
+                  iPhone 14 Plus được trang bị chip Apple A15 Bionic phiên bản
+                  5 nhân GPU, mang lại hiệu năng mạnh mẽ cho mọi tác vụ và khả
+                  năng xử lý đồ họa tốt hơn.
+                </p>
+              </div>
+            </details>
+            <details class="group [&amp;_summary::-webkit-details-marker]:hidden">
+              <summary
+                class="flex cursor-pointer items-center justify-between gap-1.5 rounded-lg bg-gray-50 dark:bg-gray-800/50 p-4 text-gray-900 dark:text-white font-medium hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+                <h3 class="text-sm font-semibold">
+                  Máy có hỗ trợ SIM vật lý không?
+                </h3>
+                <span
+                  class="material-symbols-outlined shrink-0 transition duration-300 group-open:-rotate-180 text-gray-500">expand_more</span>
+              </summary>
+              <div class="mt-4 px-4 leading-relaxed text-sm text-gray-600 dark:text-gray-300">
+                <p>
+                  Phiên bản VN/A chính hãng tại Việt Nam hỗ trợ 1 Nano SIM vật
+                  lý và 1 eSIM, hoặc bạn có thể sử dụng nhiều eSIM trên cùng
+                  một thiết bị.
+                </p>
+              </div>
+            </details>
+            <details class="group [&amp;_summary::-webkit-details-marker]:hidden">
+              <summary
+                class="flex cursor-pointer items-center justify-between gap-1.5 rounded-lg bg-gray-50 dark:bg-gray-800/50 p-4 text-gray-900 dark:text-white font-medium hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+                <h3 class="text-sm font-semibold">
+                  Dung lượng pin sử dụng được bao lâu?
+                </h3>
+                <span
+                  class="material-symbols-outlined shrink-0 transition duration-300 group-open:-rotate-180 text-gray-500">expand_more</span>
+              </summary>
+              <div class="mt-4 px-4 leading-relaxed text-sm text-gray-600 dark:text-gray-300">
+                <p>
+                  iPhone 14 Plus có thời lượng pin rất ấn tượng, cho phép xem
+                  video liên tục lên đến 26 giờ, là một trong những mẫu iPhone
+                  có pin tốt nhất hiện nay.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+    <section class="mb-12">
+      <div class="flex justify-between items-center mb-6">
+        <h3 class="text-xl font-bold">Sản phẩm tương tự</h3>
+        <a class="text-primary text-sm font-medium hover:underline" href="#">Xem tất cả</a>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div
+          class="bg-card-light dark:bg-card-dark rounded-xl p-4 shadow-sm border border-gray-100 dark:border-gray-800 group hover:border-primary hover:shadow-lg transition-all relative">
+          <span
+            class="absolute top-2 left-2 bg-blue-500 text-white text-[10px] font-bold px-2 py-1 rounded z-10">Mới</span>
+          <div class="h-44 flex items-center justify-center mb-4 p-2 bg-white rounded-lg relative overflow-hidden">
+            <img alt="Samsung Galaxy S23 Ultra"
+              class="h-full object-contain group-hover:scale-110 transition-transform duration-500"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMBUn-DOSMQ5__QznCc-wtlpqCkn03QUiren1UZJSv_NE8DIGXiJSBe0JXQMnxLCPXuiN0ob9zj9iRgwHtZIhfPjRmai8O-NtGVIiAba6UpLFur_PSVWGyM1S2rxm6-vR8bQhL2hFLytHEyfGT7-uCz-q2jDb14X1-DgQEXfzRQBS9QVRnVCrSUgaw-WvzmeCYc6eT7TEjgpSiRF49Lh8K_iREndjDkqJuEhgZGc6ICWLxGQp6kFTbfVk2G8Nv5AjiJzNWYVJhezw" />
+            <div class="absolute bottom-2 right-2 opacity-0 group-hover:opacity-100 transition-opacity">
+              <button class="bg-primary text-white p-2 rounded-full shadow-lg hover:bg-secondary transition-colors">
+                <span class="material-symbols-outlined text-sm">add_shopping_cart</span>
+              </button>
+            </div>
+          </div>
+          <div class="space-y-2">
+            <div class="flex gap-1">
+              <span class="bg-gray-100 dark:bg-gray-700 text-[10px] px-1.5 py-0.5 rounded text-gray-500">512GB</span>
+            </div>
+            <h3 class="font-semibold text-sm line-clamp-2 group-hover:text-primary transition-colors h-10">
+              Samsung Galaxy S23 Ultra
+            </h3>
+            <div class="flex items-end gap-2">
+              <span class="text-red-500 font-bold text-base">23.990.000₫</span>
+              <span class="text-[10px] text-gray-400 line-through mb-1">29.990.000₫</span>
+            </div>
+            <div class="flex items-center gap-1 text-[10px] text-yellow-400">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <span class="text-gray-400 ml-1">(12)</span>
+            </div>
+          </div>
+        </div>
+        <div
+          class="bg-card-light dark:bg-card-dark rounded-xl p-4 shadow-sm border border-gray-100 dark:border-gray-800 group hover:border-primary hover:shadow-lg transition-all relative">
+          <div class="h-44 flex items-center justify-center mb-4 p-2 bg-white rounded-lg relative overflow-hidden">
+            <img alt="Xiaomi 13T Pro"
+              class="h-full object-contain group-hover:scale-110 transition-transform duration-500"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQfm96Y8SWWXW7uHnn63E_E8_ak3SN-XKm35Mgl3sdVXS21wfn8taageHjo2fuAf6JftZO0n2BYU404MHWU9iukWthPzAJfS2QCd77mKcUMe8fEaj6gvhZhHwZ1sGF2h9b-MPPkWNCPVP0a_s3mkpoQTqDwbh3IOUa-7EKky87qO85xYy6TfvETwK0-gD5dC6lzs9b0rFZZrc-X_2Xu5fkNf1wyLjDnD3pWLe_RpZZUvne_pEWYngdYPODudj7CkD1B4RbKkItnYk" />
+            <div class="absolute bottom-2 right-2 opacity-0 group-hover:opacity-100 transition-opacity">
+              <button class="bg-primary text-white p-2 rounded-full shadow-lg hover:bg-secondary transition-colors">
+                <span class="material-symbols-outlined text-sm">add_shopping_cart</span>
+              </button>
+            </div>
+          </div>
+          <div class="space-y-2">
+            <div class="flex gap-1">
+              <span class="bg-gray-100 dark:bg-gray-700 text-[10px] px-1.5 py-0.5 rounded text-gray-500">Blue</span>
+            </div>
+            <h3 class="font-semibold text-sm line-clamp-2 group-hover:text-primary transition-colors h-10">
+              Xiaomi 13T Pro 5G
+            </h3>
+            <div class="flex items-end gap-2">
+              <span class="text-red-500 font-bold text-base">14.990.000₫</span>
+            </div>
+            <div class="flex items-center gap-1 text-[10px] text-yellow-400">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <span class="text-gray-400 ml-1">(89)</span>
+            </div>
+          </div>
+        </div>
+        <div
+          class="bg-card-light dark:bg-card-dark rounded-xl p-4 shadow-sm border border-gray-100 dark:border-gray-800 group hover:border-primary hover:shadow-lg transition-all relative">
+          <div class="h-44 flex items-center justify-center mb-4 p-2 bg-white rounded-lg relative overflow-hidden">
+            <img alt="iPhone 15 Pro Max"
+              class="h-full object-contain group-hover:scale-110 transition-transform duration-500"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuACJ4_TbNA4nk3MsXHZMrP3w5sXAdS-7gwnbe2qo4TXald3eObIeGtUJgYzOHxjLuEtNyJ8iNt44XR0YvK_Dd2v6e7bUb2rpUQGQcxHS3GjN5B24tb6HoHOH5WuzdeDlGxO8JqqJqo18lS2GcB2vBrG4j8041-NFDX9Kpdu3Scuer_AmXAXYnYE-3rIxbXnlUV1lhZDDtgsqygjVgl7ruHPGjVdaccbeH1QgiM7ek_UxEMpbrMrVmGUkD55EjOWajeQYCxuz92xKKs" />
+            <div class="absolute bottom-2 right-2 opacity-0 group-hover:opacity-100 transition-opacity">
+              <button class="bg-primary text-white p-2 rounded-full shadow-lg hover:bg-secondary transition-colors">
+                <span class="material-symbols-outlined text-sm">add_shopping_cart</span>
+              </button>
+            </div>
+          </div>
+          <div class="space-y-2">
+            <div class="flex gap-1">
+              <span class="bg-gray-100 dark:bg-gray-700 text-[10px] px-1.5 py-0.5 rounded text-gray-500">256GB</span>
+            </div>
+            <h3 class="font-semibold text-sm line-clamp-2 group-hover:text-primary transition-colors h-10">
+              iPhone 15 Pro Max 256GB VN/A
+            </h3>
+            <div class="flex items-end gap-2">
+              <span class="text-red-500 font-bold text-base">31.990.000₫</span>
+            </div>
+            <div class="flex items-center gap-1 text-[10px] text-yellow-400">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <span class="text-gray-400 ml-1">(45)</span>
+            </div>
+          </div>
+        </div>
+        <div
+          class="bg-card-light dark:bg-card-dark rounded-xl p-4 shadow-sm border border-gray-100 dark:border-gray-800 group hover:border-primary hover:shadow-lg transition-all relative">
+          <div class="h-44 flex items-center justify-center mb-4 p-2 bg-white rounded-lg relative overflow-hidden">
+            <img alt="Sony Xperia 1 V"
+              class="h-full object-contain group-hover:scale-110 transition-transform duration-500"
+              src="https://cdn2.cellphones.com.vn/x/media/catalog/product/s/o/sony-xperia-1-v_3__1.png" />
+            <div class="absolute bottom-2 right-2 opacity-0 group-hover:opacity-100 transition-opacity">
+              <button class="bg-primary text-white p-2 rounded-full shadow-lg hover:bg-secondary transition-colors">
+                <span class="material-symbols-outlined text-sm">add_shopping_cart</span>
+              </button>
+            </div>
+          </div>
+          <div class="space-y-2">
+            <div class="flex gap-1">
+              <span
+                class="bg-gray-100 dark:bg-gray-700 text-[10px] px-1.5 py-0.5 rounded text-gray-500">Professional</span>
+            </div>
+            <h3 class="font-semibold text-sm line-clamp-2 group-hover:text-primary transition-colors h-10">
+              Sony Xperia 1 V
+            </h3>
+            <div class="flex items-end gap-2">
+              <span class="text-red-500 font-bold text-base">29.990.000₫</span>
+            </div>
+            <div class="flex items-center gap-1 text-[10px] text-yellow-400">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <span class="text-gray-400 ml-1">(7)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="mb-12">
+      <h3 class="text-xl font-bold mb-4">Sản phẩm đã xem</h3>
+      <div class="flex overflow-x-auto gap-4 pb-4 scrollbar-hide">
+        <div
+          class="min-w-[160px] w-[160px] bg-card-light dark:bg-card-dark rounded-xl p-3 shadow-sm border border-gray-100 dark:border-gray-800 hover:shadow-md transition-all">
+          <div class="h-28 flex items-center justify-center mb-2 p-1 bg-white rounded-lg">
+            <img alt="Viewed Product" class="h-full object-contain"
+              src="https://cdn2.cellphones.com.vn/x/media/catalog/product/1/_/1_365_2_2_1.jpg" />
+          </div>
+          <h4 class="text-xs font-medium line-clamp-2 mb-1">
+            Asus ROG Phone 7
+          </h4>
+          <div class="text-primary font-bold text-sm">26.990.000₫</div>
+        </div>
+        <div
+          class="min-w-[160px] w-[160px] bg-card-light dark:bg-card-dark rounded-xl p-3 shadow-sm border border-gray-100 dark:border-gray-800 hover:shadow-md transition-all">
+          <div class="h-28 flex items-center justify-center mb-2 p-1 bg-white rounded-lg">
+            <img alt="Viewed Product" class="h-full object-contain"
+              src="https://cdn2.cellphones.com.vn/x/media/catalog/product/o/p/oppo-find-n3-flip_6_.png" />
+          </div>
+          <h4 class="text-xs font-medium line-clamp-2 mb-1">
+            OPPO Find N3 Flip
+          </h4>
+          <div class="text-primary font-bold text-sm">22.990.000₫</div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer
+    class="footer-gradient-light dark:footer-gradient-dark pt-12 pb-6 border-t border-white/20 dark:border-gray-800">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-10">
+        <div class="space-y-4">
+          <div class="flex items-center gap-2 mb-4">
+            <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center shadow-sm">
+              <span class="material-symbols-outlined text-purple-600 text-xl">call</span>
+            </div>
+            <span class="text-xl font-medium text-pink-500">Smart Zone</span>
+          </div>
+          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
+            Cửa hàng điện thoại uy tín hàng đầu Việt Nam. Chúng tôi cam kết
+            mang đến cho khách hàng những sản phẩm chính hãng với giá tốt
+            nhất.
+          </p>
+          <div class="flex gap-3 pt-2">
+            <a class="w-8 h-8 rounded-lg bg-pink-100 dark:bg-gray-800 flex items-center justify-center text-blue-600 hover:bg-white transition-colors"
+              href="#">
+              <i class="fa-brands fa-facebook-f text-sm"></i>
+            </a>
+            <a class="w-8 h-8 rounded-lg bg-pink-100 dark:bg-gray-800 flex items-center justify-center text-pink-600 hover:bg-white transition-colors"
+              href="#">
+              <i class="fa-brands fa-instagram text-sm"></i>
+            </a>
+            <a class="w-8 h-8 rounded-lg bg-pink-100 dark:bg-gray-800 flex items-center justify-center text-red-600 hover:bg-white transition-colors"
+              href="#">
+              <i class="fa-brands fa-youtube text-sm"></i>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h3 class="text-lg font-medium text-gray-900 dark:text-white mb-6">
+            Liên kết nhanh
+          </h3>
+          <ul class="space-y-3">
+            <li>
+              <a class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors" href="#">Giới
+                thiệu</a>
+            </li>
+            <li>
+              <a class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors" href="#">Sản
+                phẩm</a>
+            </li>
+            <li>
+              <a class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors flex items-center gap-1"
+                href="#"><span class="material-symbols-outlined text-sm">handyman</span>
+                Luồng người dùng</a>
+            </li>
+            <li>
+              <a class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors" href="#">Liên
+                hệ</a>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-lg font-medium text-gray-900 dark:text-white mb-6">
+            Hỗ trợ khách hàng
+          </h3>
+          <ul class="space-y-3">
+            <li>
+              <a class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors" href="#">Chính
+                sách bảo hành</a>
+            </li>
+            <li>
+              <a class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors" href="#">Chính
+                sách đổi trả</a>
+            </li>
+            <li>
+              <a class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors" href="#">Hướng
+                dẫn mua hàng</a>
+            </li>
+            <li>
+              <a class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors" href="#">Câu hỏi
+                thường gặp</a>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-lg font-medium text-gray-900 dark:text-white mb-6">
+            Liên hệ
+          </h3>
+          <ul class="space-y-4">
+            <li class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-purple-600 text-lg mt-0.5">location_on</span>
+              <span class="text-sm text-gray-600 dark:text-gray-400">123 Đường ABC, Quận 1, TP. Hồ Chí Minh</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-purple-600 text-lg">call</span>
+              <span class="text-sm text-gray-600 dark:text-gray-400">1900 xxxx</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-purple-600 text-lg">mail</span>
+              <span class="text-sm text-gray-600 dark:text-gray-400">support@smartzone.vn</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-gray-300/50 dark:border-gray-700/50 pt-6 text-center">
+        <p class="text-sm text-gray-600 dark:text-gray-400">
+          © 2025 SmartZone. Tất cả quyền được bảo lưu.
+        </p>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
